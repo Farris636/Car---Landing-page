@@ -1,0 +1,8 @@
+.tools/
+FIGMA.md
+*.log
+*.tsbuildinfo
+node_modules/
+.next/
+.env*
+.git/
